@@ -318,6 +318,7 @@
       "showOnLastDisplay": true,
       "position": 1,
       "mode": "compact",
+      "middleClickAction": "close",
       "taskbarAlign": "center",
       "widgetExpansion": "popout",
       "iconSize": 40,
@@ -569,5 +570,6 @@
       "lyrics": false
     }
   },
-  "osdWorkspaceEnabled": false
+  "osdWorkspaceEnabled": false,
+  "audioMono": false
 }
