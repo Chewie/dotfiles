@@ -9,4 +9,6 @@ binds {
 
     XF86MonBrightnessUp allow-when-locked=true { spawn "dms" "ipc" "call" "brightness" "increment" "5" ""; }
     XF86MonBrightnessDown allow-when-locked=true { spawn "dms" "ipc" "call" "brightness" "decrement" "5" ""; }
+
+    Shift+Alt+R { spawn-sh "dms screenshot --no-file --no-notify"; }
 }
