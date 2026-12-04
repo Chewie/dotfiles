@@ -62,7 +62,6 @@ return {
                 bashls = {},
                 dockerls = {},
                 tofu_ls = {},
-                -- yamlls = {},
                 biome = {},
                 tsc = {},
                 dagger = {},
@@ -77,26 +76,7 @@ return {
                     filetypes = { "tiltfile.bzl" },
                     root_markers = { ".git" },
                 },
-                pyright = {
-                    capabilities = {
-                        textDocument = {
-                            publishDiagnostics = {
-                                tagSupport = {
-                                    valueSet = { 2 },
-                                },
-                            },
-                        },
-                    },
-                    settings = {
-                        pyright = {
-                            -- Using Ruff's import organizer
-                            disableOrganizeImports = true,
-                        },
-                        python = {
-                            pythonPath = ".venv/bin/python",
-                        },
-                    },
-                },
+                ty = {},
                 ruff = {},
                 lua_ls = {
                     -- cmd = {...},
